@@ -14,7 +14,7 @@ mkdir -p ~/.claude/skills
 cp -r claude-skills/skills/* ~/.claude/skills/
 ```
 
-Copy only the folders you want if you don't need all 150. Then run `./install-community-skills.sh` for the community packs and the listing overrides.
+Copy only the folders you want if you don't need all of them. Then run `./install-community-skills.sh` for the community packs and the listing overrides.
 
 **Another Claude account (claude.ai / desktop app)**
 
@@ -67,6 +67,17 @@ Backed up from `~/.claude/skills`. Licence files are kept where the source shipp
 | Browser testing (2) | `playwright-cli`, `webapp-testing` |
 | Marketing (4) | `brand-intake`, `marketing-council`, `marketing-psychology`, `product-marketing` |
 | Other (4) | `figma`, `problem-diagnosis`, `prod-by-claude`, `x-posting-license` |
+
+### VC fundraising toolkit (2)
+
+Added on 2026-12-05 from [tjboudreaux/cc-skills-vc-fundraising](https://github.com/tjboudreaux/cc-skills-vc-fundraising/tree/dc227c825356ef5aeab1fe7ce4928c2cd21becec) by Travis Boudreaux (MIT).
+
+| Skill | Use |
+|---|---|
+| `fundraising-narrative` | Investor stories, pitch structure, earned secrets, why now, and evidence of value |
+| `investor-relations` | Investor updates, board materials, and ongoing investor communication |
+
+These are the two standalone skills. The upstream plugin's commands and agents are not bundled here. Each folder includes the original MIT license and a pinned source reference.
 
 ## Which skills Claude sees
 
